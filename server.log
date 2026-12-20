@@ -1,0 +1,24 @@
+2026-12-20 09:00:00 INFO Request processed
+2026-12-20 09:07:00 WARNING Disk usage high
+2026-12-20 09:16:00 INFO User login successful
+2026-12-20 09:25:00 INFO User login successful
+2026-12-20 09:32:00 INFO Request processed
+2026-12-20 09:34:00 WARNING Disk usage high
+2026-12-20 09:36:00 ERROR Null pointer in handler
+2026-12-20 09:37:00 WARNING Slow response detected
+2026-12-20 09:38:00 ERROR Database connection failed
+2026-12-20 09:47:00 ERROR Request timeout
+2026-12-20 09:54:00 INFO User login successful
+2026-12-20 09:59:00 WARNING Retry attempt for request
+2026-12-20 10:02:00 INFO Request processed
+2026-12-20 10:08:00 INFO User login successful
+2026-12-20 10:09:00 WARNING Slow response detected
+2026-12-20 10:18:00 INFO Cache refreshed
+2026-12-20 10:26:00 WARNING Slow response detected
+2026-12-20 10:32:00 INFO Request processed
+2026-12-20 10:36:00 INFO Cache refreshed
+2026-12-20 10:45:00 INFO Cache refreshed
+2026-12-20 10:53:00 INFO User login successful
+2026-12-20 10:55:00 WARNING Disk usage high
+2026-12-20 11:01:00 INFO Service started
+2026-12-20 11:08:00 INFO User login successful
